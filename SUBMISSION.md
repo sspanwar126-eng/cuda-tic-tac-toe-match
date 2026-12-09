@@ -10,7 +10,7 @@ https://github.com/sspanwar126-eng/cuda-tic-tac-toe-match
 
 ## Proof of execution artifacts
 
-The repository's `artifacts/` directory contains the match JSON and console log from the recorded run on an NVIDIA GeForce RTX 4060 Laptop GPU. The repository also includes `gpu-tic-tac-toe.mp4`, the narrated demonstration associated with that run.
+The repository's `artifacts/` directory contains the match JSON and console log from a prior run on an NVIDIA GeForce RTX 4060 Laptop GPU. The repository also includes `gpu-tic-tac-toe.mp4`, a narrated demonstration associated with that earlier run. These are historical artifacts; the updated code has not yet been run in the current workstation session.
 
 ## Code Project Description
 
@@ -20,5 +20,5 @@ The main lesson was how to express independent work as batched tensor operations
 
 ## Project Presentation/Demonstration
 
-The repository includes a 5–10 minute presentation outline in `PRESENTATION.md` and the narrated demonstration file `gpu-tic-tac-toe.mp4`. Course presentation URL: **Upload the video and insert its share URL here.**
+The repository includes a 5–10 minute presentation outline in `PRESENTATION.md`. The existing narrated project demo is `gpu-tic-tac-toe.mp4`; it is not a newly recorded 5–10 minute capstone presentation. Course presentation URL: **Record a 5–10 minute presentation, upload it, and paste its reviewer-accessible share URL here.**
 
